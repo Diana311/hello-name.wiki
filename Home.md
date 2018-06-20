@@ -8,8 +8,6 @@
 > 여기는 인용문
 
 ''''
-package Model;
-
 public class test {
 
 	public static void main(String[] args) {
